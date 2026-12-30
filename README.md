@@ -1,10 +1,10 @@
 Hi, I'm Amadeus, a Software Engineer at Trade Nation focused on frontend and AI enablement, based in Kuching, Sarawak.
 
-Day to day I ship React and TypeScript features for our trading platform, and I built and maintain our team's internal Claude Code plugin setup used across our Malaysia and London engineering teams.
+Day to day I ship React and TypeScript features for our trading platform and lead the team's adoption of agentic development with Claude Code.
 
 ### Selected projects
 
-- **Music Studio** *(private, local app)*: unattended pipeline that turns a song idea into a scheduled YouTube lyric video and 2-3 Shorts using LLM song kits, AudioShake word-level sync, local 4K Real-ESRGAN upscaling, Remotion NVENC renders, and a SQLite/Drizzle job queue.
+- **Music Studio** *(private, local app)*: unattended pipeline that turns a song idea into a scheduled YouTube lyric video and 2-3 Shorts using LLM song kits, AudioShake word-level sync, local 4K Real-ESRGAN upscaling, Remotion NVENC renders, and a SQLite/Drizzle job queue. Produces the videos on [NOTOVA](https://www.youtube.com/@notovamusic).
 - **Travel Planner** *(private)*: mobile-first trip planner built to replace Word itineraries, with day schedules, bookings, expenses, Leaflet maps, service-worker offline copies, Better Auth login, a Payload CMS MCP endpoint for AI editing, and Neon Postgres.
 - **[Tenancy Assistant](https://github.com/amalimm/tenancy-assistant)** ([live demo](https://tenancy-assistant-demo.vercel.app)): shared-house bill splitter prorating electricity by occupancy with running balances, Better Auth Google OAuth, CASL permissions, and a nightly-reset demo (Next.js, TypeScript, Turso, Drizzle ORM, Playwright).
 
