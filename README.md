@@ -1,28 +1,28 @@
-Hi, I'm Amadeus, a Software Engineer at Trade Nation focused on frontend and AI enablement, based in Kuching, Sarawak.
+Hi, I'm Amadeus, a software engineer at Trade Nation.
 
-Day to day I ship React and TypeScript features for our trading platform and lead the team's adoption of agentic development with Claude Code.
+I lead our engineering team's move to AI coding agents and build React and TypeScript features for the trading platform. I work in English, Mandarin and Malay.
 
-### Selected projects
+### Projects
 
-- **Music Studio** *(private, local app)*: unattended pipeline that turns a song idea into a scheduled YouTube lyric video and 2-3 Shorts using LLM song kits, AudioShake word-level sync, local 4K Real-ESRGAN upscaling, Remotion NVENC renders, and a SQLite/Drizzle job queue. Produces the videos on [NOTOVA](https://www.youtube.com/@notovamusic).
-- **Travel Planner** *(private)*: mobile-first trip planner built to replace Word itineraries, with day schedules, bookings, expenses, Leaflet maps, service-worker offline copies, Better Auth login, a Payload CMS MCP endpoint for AI editing, and Neon Postgres.
-- **[Tenancy Assistant](https://github.com/amalimm/tenancy-assistant)** ([live demo](https://tenancy-assistant-demo.vercel.app)): shared-house bill splitter prorating electricity by occupancy with running balances, Better Auth Google OAuth, CASL permissions, and a nightly-reset demo (Next.js, TypeScript, Turso, Drizzle ORM, Playwright).
+- **[Tenancy Assistant](https://github.com/amalimm/tenancy-assistant)**: bill splitter for shared houses that divides each bill by the days each person was home. [Live demo](https://tenancy-assistant-demo.vercel.app). Next.js, Drizzle ORM, Turso, Playwright.
+- **[amadeuslim.vercel.app](https://amadeuslim.vercel.app)**: my blog, with a chat that answers only from my profile and posts, and an MCP server so an agent can publish. Next.js, Payload CMS, Postgres.
+- **Music Studio**, private: takes a song idea to a finished lyric video on my YouTube channel, [NOTOVA](https://www.youtube.com/@notovamusic). Next.js, LLM APIs, Remotion.
+- **Travel Planner**, private: day schedules, bookings, shared expenses and offline copies. An MCP endpoint lets an agent edit the trip. Next.js, Payload CMS, Postgres.
+
+### Open source
+
+- [Payload CMS #17761](https://github.com/payloadcms/payload/pull/17761), under review: a restored version is stamped with the time of the restore, so it no longer sinks to the bottom of the version list.
 
 ### Writing
 
-I write about practical agentic workflows at [amadeuslim.vercel.app/blog](https://amadeuslim.vercel.app/blog):
-
-- [How our dev team went from autocomplete to AI-native](https://amadeuslim.vercel.app/blog/team-wide-ai-native)
-- [Skills, rules and hooks for coding agents](https://amadeuslim.vercel.app/blog/skills-vs-rules)
-- [Why our main agent delegates almost everything](https://amadeuslim.vercel.app/blog/context-is-the-budget)
-- [We onboard agents like new joiners, with behavior docs](https://amadeuslim.vercel.app/blog/behavior-docs-living-memory)
 - [The writer should never review](https://amadeuslim.vercel.app/blog/the-writer-should-never-review)
-- [What ten versions of a showreel taught me about directing with AI](https://amadeuslim.vercel.app/blog/ten-versions-of-a-showreel)
+- [We onboard agents like new joiners, with behavior docs](https://amadeuslim.vercel.app/blog/behavior-docs-living-memory)
+- [Why our main agent delegates almost everything](https://amadeuslim.vercel.app/blog/context-is-the-budget)
+- [Skills, rules and hooks for coding agents](https://amadeuslim.vercel.app/blog/skills-vs-rules)
+- [How our dev team went from autocomplete to AI-native](https://amadeuslim.vercel.app/blog/team-wide-ai-native)
 
 ### Stack
 
-TypeScript, React, Next.js, Payload CMS, Redux Toolkit, Node.js, Python, Laravel, PostgreSQL, SQLite/Turso, Drizzle ORM, Vitest, Playwright, Claude Code, MCP.
+TypeScript, React, Next.js, Redux Toolkit, Laravel, MySQL, Postgres, Vitest, Playwright, Claude Code, MCP
 
-### Links
-
-[Portfolio](https://amadeuslim.vercel.app) · [Blog](https://amadeuslim.vercel.app/blog) · [LinkedIn](https://linkedin.com/in/amadeuslim)
+[Website](https://amadeuslim.vercel.app) · [LinkedIn](https://www.linkedin.com/in/amadeuslim)
